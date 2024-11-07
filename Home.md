@@ -1,4 +1,3 @@
-&nbsp; 
 # 🏁 INTRODUCTION
 
 # RevTech: Pioneering Innovation in Motorsports and Automotive Engineering
